@@ -1453,31 +1453,3 @@ img {
 #answer {
     text-shadow: 1px 1px 2px #000;
 }
-body {
-    position: relative;
-}
-
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-
-    background: rgba(0, 0, 0, 0.50);
-
-    z-index: 1;
-    pointer-events: none;
-}
-
-/* Keep website content above the layer */
-
-.container {
-    position: relative;
-    z-index: 2;
-}
-
-/* Keep popup and loader visible */
-
-#customPopup,
-#loader {
-    z-index: 99999;
-}
