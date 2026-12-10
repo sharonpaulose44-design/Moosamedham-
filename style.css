@@ -81,11 +81,11 @@ height:70px;
 
 border-radius:50%;
 
-border:3px solid #e50914;
+border:3px solid #f40000cd;
 
 object-fit:cover;
 
-box-shadow:0 0 15px rgba(229,9,20,.5);
+box-shadow:0 0 15px rgba(0, 0, 0, 0.5019607843137255);
 
 }
 
@@ -189,7 +189,7 @@ transition:.3s;
 
 .questionArea input:focus{
 
-border-color:#e50914;
+border-color:#000000;
 
 }
 
@@ -1452,4 +1452,8 @@ img {
 }
 #answer {
     text-shadow: 1px 1px 2px #000;
+}
+
+#answer {
+    box-shadow: 0 0 3px rgba(138, 5, 5, 0.7490196078431373) !important;
 }
