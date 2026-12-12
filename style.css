@@ -1457,3 +1457,191 @@ img {
 #answer {
     box-shadow: 0 0 3px rgba(138, 5, 5, 0.7490196078431373) !important;
 }
+
+/* =================================
+   MOOSAMEDHAM - MOBILE RESPONSIVE FIX
+================================= */
+
+/* Prevent horizontal scrolling */
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 12px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    min-width: 0;
+}
+
+/* Heading */
+h1 {
+    font-size: clamp(23px, 7vw, 30px);
+}
+
+.subtitle {
+    font-size: clamp(11px, 3.5vw, 14px);
+}
+
+/* Top section */
+.topRow {
+    grid-template-columns: minmax(55px, 75px) minmax(0, 1fr) minmax(55px, 65px);
+    gap: 6px;
+}
+
+.player {
+    min-width: 0;
+}
+
+.avatar {
+    width: clamp(48px, 16vw, 70px);
+    height: clamp(48px, 16vw, 70px);
+}
+
+#questionsLeft,
+.circle {
+    width: clamp(52px, 17vw, 75px);
+    height: clamp(52px, 17vw, 75px);
+    font-size: clamp(20px, 6vw, 30px);
+}
+
+/* Question area */
+.questionArea,
+.questionBox {
+    width: 100%;
+    min-width: 0;
+}
+
+.questionArea input,
+.questionBox input {
+    min-width: 0;
+    width: 100%;
+    font-size: 15px;
+}
+
+#askBtn {
+    flex-shrink: 0;
+}
+
+/* Answer */
+.answerRow,
+.answerArea {
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+}
+
+#answer {
+    min-width: 70px;
+    max-width: min(170px, 55vw);
+    overflow-wrap: anywhere;
+}
+
+/* Guess section */
+.guessArea,
+.bottomButtons,
+.history {
+    width: 100%;
+    min-width: 0;
+}
+
+#guessInput {
+    width: 100%;
+    min-width: 0;
+    font-size: 16px;
+}
+
+/* Buttons */
+#guessBtn,
+#revealBtn,
+#newGameBtn {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* History */
+.historyItem {
+    min-width: 0;
+    flex-wrap: wrap;
+}
+
+.historyQuestion {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .container {
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .topRow {
+        grid-template-columns: 55px minmax(0, 1fr) 55px;
+        gap: 4px;
+    }
+
+    .player p {
+        font-size: 11px;
+    }
+
+    .questionArea {
+        gap: 6px;
+    }
+
+    #askBtn {
+        width: 60px !important;
+        font-size: 13px !important;
+    }
+
+    #guessBtn,
+    #revealBtn,
+    #newGameBtn {
+        font-size: 14px;
+    }
+}
+
+/* Short screens */
+@media (max-height: 700px) {
+
+    .top {
+        margin-bottom: 12px;
+    }
+
+    .counter {
+        margin: 15px 0;
+    }
+
+    .guessArea {
+        margin-top: 12px;
+        gap: 10px;
+    }
+
+    .bottomButtons {
+        margin-top: 12px;
+        gap: 10px;
+    }
+
+    .history {
+        margin-top: 15px !important;
+    }
+}
