@@ -1641,16 +1641,4 @@ h1 {
         gap: 10px;
     }
 
-    .history {
-        margin-top: 15px !important;
-    }
-}
-.history {
-    padding-bottom: 150px;
-}
-
-.history::after {
-    content: "";
-    display: block;
-    height: 100px;
-}
+ 
