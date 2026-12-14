@@ -1645,7 +1645,12 @@ h1 {
         margin-top: 15px !important;
     }
 }
-.question-history {
-    margin-bottom: 100px;
-    padding-bottom: 60px;
+.history {
+    padding-bottom: 150px;
+}
+
+.history::after {
+    content: "";
+    display: block;
+    height: 100px;
 }
